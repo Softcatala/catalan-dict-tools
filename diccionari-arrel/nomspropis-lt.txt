@@ -83,6 +83,7 @@
 #Cloé (o Cloè) Cloé (o Cloè) NPFSSP0 # avl: noms de persona
 #Colassa Colassa NPFSSP0 # avl: noms de persona
 #Colàs Colàs NPMSSP0 # avl: noms de persona
+#Comfort Comfort NPCN000 # wikidata
 #Consagració Consagració NPFSSP0 # avl: noms de persona
 #Consol Consol NPCSSP0 # avl: noms de persona
 #Constant Constant NPMSSP0 # avl: noms de persona
@@ -23076,7 +23077,6 @@ Comes Comes NPCNSP0
 Comes Comes NPFPG00
 Comesòlives Comesòlives NPCSG00
 Comet Comet NPCNSP0
-Comfort Comfort NPCN000 # wikidata
 Comfrey Comfrey NPCN000 # wikidata
 Comiac Comiac NPCN000 # wikidata
 Comilla Comilla NPCSG00

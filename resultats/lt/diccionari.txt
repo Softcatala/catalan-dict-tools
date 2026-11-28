@@ -23017,7 +23017,6 @@ Comes Comes NPCNSP0
 Comes Comes NPFPG00
 Comesòlives Comesòlives NPCSG00
 Comet Comet NPCNSP0
-Comfort Comfort NPCN000
 Comfrey Comfrey NPCN000
 Comiac Comiac NPCN000
 Comilla Comilla NPCSG00
@@ -177502,6 +177501,7 @@ antisonor antisonor AQ0MS0
 antisonora antisonor AQ0FS0
 antisonores antisonor AQ0FP0
 antisonors antisonor AQ0MP0
+antisoroll antisoroll AQ0CN0
 antisovietisme antisovietisme NCMS000
 antisovietismes antisovietisme NCMP000
 antisoviètic antisoviètic AQ0MS0
@@ -915803,7 +915803,11 @@ microelectromecànics microelectromecànic AQ0MP0
 microelectromecàniques microelectromecànic AQ0FP0
 microelectronoscòpia microelectronoscòpia NCFS000
 microelectronoscòpies microelectronoscòpia NCFP000
+microelectrònic microelectrònic AQ0MS0
+microelectrònica microelectrònic AQ0FS0
 microelectrònica microelectrònica NCFS000
+microelectrònics microelectrònic AQ0MP0
+microelectròniques microelectrònic AQ0FP0
 microelectròniques microelectrònica NCFP000
 microelèctrode microelèctrode NCMS000
 microelèctrodes microelèctrode NCMP000
