@@ -98203,6 +98203,7 @@ Yoigo Yoigo NPCN000 # wikidata
 Yokadouma Yokadouma NPCSG00 # esadir topònims
 Yokhtik Yokhtik NPCN000 # wikidata
 Yokkaichi Yokkaichi NPCSG00
+Yoknapatawpha Yoknapatawpha NPCSG00
 Yoko Yoko NPCN000 # wikidata
 Yokohama Yokohama NPCSG00
 Yokohama-e Yokohama-e NPCN000 # wikidata

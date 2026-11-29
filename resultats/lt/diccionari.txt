@@ -98660,6 +98660,7 @@ Yoigo Yoigo NPCN000
 Yokadouma Yokadouma NPCSG00
 Yokhtik Yokhtik NPCN000
 Yokkaichi Yokkaichi NPCSG00
+Yoknapatawpha Yoknapatawpha NPCSG00
 Yoko Yoko NPCN000
 Yokohama Yokohama NPCSG00
 Yokohama-e Yokohama-e NPCN000
