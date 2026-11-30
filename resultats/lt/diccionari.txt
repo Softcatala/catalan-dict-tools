@@ -1158766,8 +1158766,10 @@ semidirigida semidirigit AQ0FS0
 semidirigides semidirigit AQ0FP0
 semidirigit semidirigit AQ0MS0
 semidirigits semidirigit AQ0MP0
-semidisminuït semidisminuït AQ0CS0
-semidisminuïts semidisminuït AQ0CP0
+semidisminuïda semidisminuït AQ0FS0
+semidisminuïdes semidisminuït AQ0FP0
+semidisminuït semidisminuït AQ0MS0
+semidisminuïts semidisminuït AQ0MP0
 semidivina semidiví AQ0FS0
 semidivines semidiví AQ0FP0
 semidivins semidiví AQ0MP0
