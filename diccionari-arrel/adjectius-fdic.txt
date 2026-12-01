@@ -27124,6 +27124,7 @@ pseudohermafrodita=categories: A;fonts: LT;
 pseudohipertròfic pseudohipertròfica=categories: A;fonts: dsalut;
 pseudohistòric pseudohistòrica=categories: A;fonts: derivat;
 pseudointel·lectual=categories: A;fonts: derivat;
+pseudointeressant=categories: A;fonts: derivat;
 pseudolegal=categories: A;fonts: LT;
 pseudoliterari pseudoliterària=categories: A;fonts: derivat;
 pseudomembranós pseudomembranosa=categories: A;fonts: dsalut;

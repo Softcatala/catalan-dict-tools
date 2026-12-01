@@ -215,6 +215,7 @@
 #Malic Malic NPMSSP0 # avl: noms de persona
 #Mar Mar NPFSSP0 # avl: noms de persona
 #Maravella Maravella NPFSSP0 # avl: noms de persona
+#Marcé Marcé NPCN000 # wikidata
 #Martes Marta NPFPSP0
 #Martiri Martiri NPFSSP0 # avl: noms de persona
 #Març Març NPMSSP0 # avl: noms de persona
@@ -242,6 +243,7 @@
 #Nadal Nadal NPMSSP0
 #Nakhitxevan Nakhitxevan NPCSG00
 #Nel Nel NPMSSP0 # avl: noms de persona
+#Nene Nene NPCN000 # wikidata
 #Neto Neto NPMSSP0 # esadir
 #Nose Nose NPCN000 # wikidata
 #Nunya Nunya NPFSSP0 # avl: noms de persona
@@ -54629,7 +54631,6 @@ Marcy Marcy NPCN000 # wikidata
 Marcy-l'Étoile Marcy-l'Étoile NPCN000 # wikidata
 Marcy-sous-Marle Marcy-sous-Marle NPCN000 # wikidata
 Marcèvol Marcèvol NPCSG00
-Marcé Marcé NPCN000 # wikidata
 Marcé-sur-Esves Marcé-sur-Esves NPCN000 # wikidata
 Marcó Marcó NPCNSP0
 Marcús Marcús NPCNSP0
@@ -56507,6 +56508,7 @@ Melun Melun NPCSG00
 Melungtse Melungtse NPCN000 # wikidata
 Melusa Melusa NPFSG00
 Melvern Melvern NPCN000 # wikidata
+Melville Melville NPCNSP0
 Melville Melville NPCSG00
 Melvin Melvin NPCN000 # wikidata
 Melvina Melvina NPCN000 # wikidata
@@ -62056,7 +62058,6 @@ Nenagh Nenagh NPCN000 # wikidata
 Nenahnezad Nenahnezad NPCN000 # wikidata
 Nenana Nenana NPCN000 # wikidata
 Nendaz Nendaz NPCN000 # wikidata
-Nene Nene NPCN000 # wikidata
 Nenilinium Nenilinium NPCN000 # wikidata
 Nenince Nenince NPCN000 # wikidata
 Nenya Nenya NPCN000 # wikidata
