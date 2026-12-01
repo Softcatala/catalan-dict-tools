@@ -79422,6 +79422,7 @@ submatriu=categories: F;fonts: derivat;
 submaxil·laritis=categories: FI;fonts: dsalut;
 submaxil·lectomia=categories: F;fonts: dsalut;
 submaxil·litis=categories: FI;fonts: dsalut;
+submediant=categories: F;fonts: música;
 submenú [pl. submenús]=categories: M;fonts: LT;
 submergibilitat=categories: F;fonts: LT;
 submergible=categories: M;fonts: LT;

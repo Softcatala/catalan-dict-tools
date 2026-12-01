@@ -1190578,6 +1190578,8 @@ submaxil·lars submaxil·lar AQ0CP0
 submaxil·lectomia submaxil·lectomia NCFS000
 submaxil·lectomies submaxil·lectomia NCFP000
 submaxil·litis submaxil·litis NCFN000
+submediant submediant NCFS000
+submediants submediant NCFP000
 submediterrani submediterrani AQ0MS0
 submediterranis submediterrani AQ0MP0
 submediterrània submediterrani AQ0FS0
