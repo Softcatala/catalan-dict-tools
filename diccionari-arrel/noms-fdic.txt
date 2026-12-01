@@ -59062,6 +59062,7 @@ neurolues=categories: FI;fonts: LT;
 neurolèptic=categories: M;fonts: LT;
 neuroma=categories: M;fonts: LT;
 neuromalàcia=categories: F;fonts: dsalut;
+neuromania=categories: F;fonts: derivat;
 neuromatosi=categories: F;fonts: dsalut;
 neuromelanina=categories: F;fonts: dsalut;
 neuromelitocòccia=categories: F;fonts: dsalut;

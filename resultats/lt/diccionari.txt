@@ -718490,6 +718490,10 @@ eticolegal eticolegal AQ0CS0
 eticolegals eticolegal AQ0CP0
 eticomoral eticomoral AQ0CS0
 eticomorals eticomoral AQ0CP0
+eticopedagògic eticopedagògic AQ0MS0
+eticopedagògica eticopedagògic AQ0FS0
+eticopedagògics eticopedagògic AQ0MP0
+eticopedagògiques eticopedagògic AQ0FP0
 eticopolític eticopolític AQ0MS0
 eticopolítica eticopolític AQ0FS0
 eticopolítics eticopolític AQ0MP0
@@ -906897,6 +906901,10 @@ memoritzacions memorització NCFP000
 memorització memorització NCFS000
 memoritzada memoritzar VMP00SF0
 memoritzades memoritzar VMP00PF0
+memoritzador memoritzador AQ0MS0
+memoritzadora memoritzador AQ0FS0
+memoritzadores memoritzador AQ0FP0
+memoritzadors memoritzador AQ0MP0
 memoritzam memoritzar VMIP1P0B
 memoritzant memoritzar VMG00000
 memoritzar memoritzar VMN00000
@@ -944322,6 +944330,8 @@ neurològiques neurològic AQ0FP0
 neuroma neuroma NCMS000
 neuromalàcia neuromalàcia NCFS000
 neuromalàcies neuromalàcia NCFP000
+neuromania neuromania NCFS000
+neuromanies neuromania NCFP000
 neuromatosi neuromatosi NCFS000
 neuromatosis neuromatosi NCFP000
 neuromelanina neuromelanina NCFS000
