@@ -47137,6 +47137,7 @@ Klaksvík Klaksvík NPCN000
 Klamath Klamath NPCSG00
 Klana Klana NPCN000
 Klang Klang NPCN000
+Klangfarbenmelodie Klangfarbenmelodie NCFS000
 Klanxbüll Klanxbüll NPCN000
 Klaproth Klaproth NPCN000
 Klasov Klasov NPCN000
@@ -723249,6 +723250,8 @@ exclaustrésseu exclaustrar VMSI2P05
 exclaustréssim exclaustrar VMSI1P02
 exclaustréssiu exclaustrar VMSI2P02
 exclaustrí exclaustrar VMIS1S00
+exclavament exclavament NCMS000
+exclavaments exclavament NCMP000
 exclergue exclergue NCMS000
 exclergues exclergue NCMP000
 excloc excloure VMIP1S00
