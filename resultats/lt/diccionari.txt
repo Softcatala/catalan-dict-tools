@@ -1189476,6 +1189476,8 @@ subexposésseu subexposar VMSI2P05
 subexposéssim subexposar VMSI1P02
 subexposéssiu subexposar VMSI2P02
 subexposí subexposar VMIS1S00
+subexpressions subexpressió NCFP000
+subexpressió subexpressió NCFS000
 subexpòs subexposar VMIP1S0B
 subfamília subfamília NCFS000
 subfamílies subfamília NCFP000
@@ -1192623,6 +1192625,8 @@ subtercians subtercià AQ0MP0
 subtercià subtercià AQ0MS0
 subterfugi subterfugi NCMS000
 subterfugis subterfugi NCMP000
+subterme subterme NCMS000
+subtermes subterme NCMP000
 subterminal subterminal AQ0CS0
 subterminals subterminal AQ0CP0
 subterrani subterrani AQ0MS0
