@@ -982331,8 +982331,8 @@ passesses passar VMSI2S05
 passessin passar VMSI3P02
 passessis passar VMSI2S02
 passet passet NCMS000
-passeta passeta NCMS000
-passetes passeta NCMP000
+passeta passeta NCFS000
+passetes passeta NCFP000
 passets passet NCMP000
 passeu passar VMIP2P00
 passeu passar VMM02P0X
