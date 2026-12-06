@@ -25586,6 +25586,7 @@ Cèsia Cèsia NPFSSP0
 Céaux Céaux NPCN000
 Céligny Céligny NPCN000
 Céline Céline NPCNSP0
+Céllecs Céllecs NPCNG00
 Cély Cély NPCN000
 Cérans-Foulletourte Cérans-Foulletourte NPCN000
 Cérences Cérences NPCN000
@@ -81102,6 +81103,7 @@ Sarh Sarh NPCSG00
 Sari-Solenzara Sari-Solenzara NPCN000
 Sarichioi Sarichioi NPCN000
 Sariegos Sariegos NPCN000
+Sarinyena Sarinyena NPFSG00
 Saris Saris NPCNSP0
 Saritaea Saritaea NPCN000
 Sark Sark NPCSG00
@@ -1168925,6 +1168927,11 @@ sinizesi sinizesi NCFS000
 sinizesis sinizesi NCFP000
 sinneurosi sinneurosi NCFS000
 sinneurosis sinneurosi NCFP000
+sino-japonesa sino-japonès AQ0FS0
+sino-japoneses sino-japonès AQ0FP0
+sino-japonesos sino-japonès AQ0MP0
+sino-japonès sino-japonès AQ0MS0
+sino-japonés sino-japonès AQ0MS0
 sinoamericana sinoamericà AQ0FS0
 sinoamericanes sinoamericà AQ0FP0
 sinoamericans sinoamericà AQ0MP0

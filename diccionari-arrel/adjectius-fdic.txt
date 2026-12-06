@@ -30136,6 +30136,7 @@ sinistromanual=categories: A;fonts: dsalut;
 sinistroocular=categories: A;fonts: dsalut;
 sinistropedal=categories: A;fonts: dsalut;
 sinistrors sinistrorsa=categories: A;fonts: LT;
+sino-japonès sino-japonesa=categories: A;fonts: viquipedia;
 sinoamericà sinoamericana=categories: A;fonts: derivat;
 sinoatrial=categories: A;fonts: dsalut;
 sinoauricular=categories: A;fonts: termcat;
