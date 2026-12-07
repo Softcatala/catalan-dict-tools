@@ -708,6 +708,7 @@ anteposar=categories: V;model:anquilosar;fonts: LT;
 anticipar=categories: V;model:cantar;fonts: LT;
 antologar=categories: V;model:pregar;fonts: derivat;
 antologitzar=categories: V;model:cantar;fonts: termcat;
+antropitzar=categories: V;model:cantar;fonts: termcat;
 antropomorfitzar=categories: V;model:cantar;fonts: dfrequencies;
 antullar=categories: V;model:cantar;fonts: LT;
 anul·lar=categories: V;model:anul·lar;fonts: LT;

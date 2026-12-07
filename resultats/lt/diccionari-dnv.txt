@@ -19449,8 +19449,6 @@ desbudelladores desbudellador AQ0FP0
 desbudelladores desbudellador NCFP000
 desbudelladors desbudellador AQ0MP0
 desbudelladors desbudellador NCMP000
-desbudellament desbudellament NCMS000
-desbudellaments desbudellament NCMP000
 desburg desburgar VMIP1S0B
 desburga desburgar VMIP3S00
 desburga desburgar VMM02S00

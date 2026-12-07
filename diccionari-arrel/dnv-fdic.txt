@@ -1282,7 +1282,6 @@ desbromadora=categories: F;fonts: DNV;
 desbromar=categories: V;model:cantar;fonts: DNV;
 desbudellador -a=categories: A;fonts: DNV;
 desbudellador -a=categories: MF;fonts: DNV;
-desbudellament=categories: M;fonts: DNV;
 desburgable=categories: A;fonts: DNV; # -able pendent de revisió
 desburgada=categories: F;fonts: DNV;
 desburgador -a=categories: A;fonts: DNV;
