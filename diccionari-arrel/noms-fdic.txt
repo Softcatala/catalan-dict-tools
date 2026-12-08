@@ -50955,6 +50955,7 @@ llirga=categories: F;fonts: LT;
 lliri=categories: M;fonts: LT;
 lliriblau=categories: M;fonts: LT;
 llirijonc=categories: M;fonts: LT;
+llirisme=categories: MS;fonts: derivat col·loquial;
 llirià lliriana=categories: MF;fonts: LT;
 llisada=categories: F;fonts: LT;
 llisall=categories: M;fonts: LT;

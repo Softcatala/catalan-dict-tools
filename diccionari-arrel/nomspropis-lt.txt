@@ -64333,6 +64333,7 @@ Oenopides Oenopides NPCN000 # wikidata
 Oensingen Oensingen NPCN000 # wikidata
 Oermingen Oermingen NPCN000 # wikidata
 Oest Oest NPCSG00
+Oesterlé-Masser Oesterlé-Masser NPCNSP0
 Oevenum Oevenum NPCN000 # wikidata
 Ofanto Ofanto NPCSG00
 Ofaqim Ofaqim NPCSG00 # esadir topònims

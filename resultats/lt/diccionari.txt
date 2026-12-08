@@ -64535,6 +64535,7 @@ Oenopides Oenopides NPCN000
 Oensingen Oensingen NPCN000
 Oermingen Oermingen NPCN000
 Oest Oest NPCSG00
+Oesterlé-Masser Oesterlé-Masser NPCNSP0
 Oevenum Oevenum NPCN000
 Ofanto Ofanto NPCSG00
 Ofaqim Ofaqim NPCSG00
@@ -355423,6 +355424,8 @@ copresidentes copresident NCFP000
 copresidents copresident NCMP000
 copresidència copresidència NCFS000
 copresidències copresidència NCFP000
+coprimer coprimer AQ0MS0
+coprimers coprimer AQ0MP0
 coprincesa coprincesa NCFS000
 coprinceses coprincesa NCFP000
 coprincipat coprincipat NCMS000
@@ -877674,6 +877677,7 @@ lliriblaus lliriblau NCMP000
 llirijonc llirijonc NCMS000
 llirijoncs llirijonc NCMP000
 lliris lliri NCMP000
+llirisme llirisme NCMS000
 llirià llirià AQ0MS0
 llirià llirià NCMS000
 llirs llir NCMP000

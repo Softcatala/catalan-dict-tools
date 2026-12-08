@@ -8006,6 +8006,7 @@ copiós copiosa [sup. copiosíssim]=categories: A; font:apertium;
 coplanar=categories: A;fonts: LT;
 coplanari coplanària=categories: A;fonts: LT;
 coponenc coponenca=categories: A;fonts: LT;
+coprimer=categories: AM;fonts: termcat;
 coprobi copròbia=categories: A;fonts: LT;
 coproductor coproductora=categories: A;fonts: LT;
 coprogènic coprogènica=categories: A;fonts: LT;
