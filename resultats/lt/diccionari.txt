@@ -49183,6 +49183,7 @@ Langfossen Langfossen NPCN000
 Langila Langila NPCN000
 Langjökull Langjökull NPCN000
 Langkawi Langkawi NPCSG00
+Langlands Langlands NPCNSP0
 Langley Langley NPCSG00
 Langman Langman NPCNSP0
 Langmuir Langmuir NPCN000
@@ -1196360,6 +1196361,9 @@ superamic superamic AQ0MS0
 superamics superamic AQ0MP0
 superamiga superamic AQ0FS0
 superamigues superamic AQ0FP0
+superampla superample AQ0FS0
+superample superample AQ0MS0
+superamples superample AQ0CP0
 superant superar VMG00000
 superantigen superantigen NCMS000
 superantígens superantigen NCMP000

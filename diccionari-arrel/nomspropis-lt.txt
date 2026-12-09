@@ -49030,6 +49030,7 @@ Langfossen Langfossen NPCN000 # wikidata
 Langila Langila NPCN000 # wikidata
 Langjökull Langjökull NPCN000 # wikidata
 Langkawi Langkawi NPCSG00 # esadir topònims
+Langlands Langlands NPCNSP0
 Langley Langley NPCSG00
 Langman Langman NPCNSP0 # medical
 Langmuir Langmuir NPCN000 # wikidata
@@ -100019,4 +100020,3 @@ uTorrent uTorrent NPCNO00
 Ḥaǧǧa Ḥaǧǧa NPCSG00
 Ḥaḍramawt Ḥaḍramawt NPCSG00
 Ṭanṭā Ṭanṭā NPCSG00
-Langlands Langlands NPCNSP0
