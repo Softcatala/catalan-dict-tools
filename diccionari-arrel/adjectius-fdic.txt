@@ -1747,6 +1747,7 @@ amoïnós amoïnosa=categories: A;fonts: LT;
 ampelòfag ampelòfaga=categories: A;fonts: LT;
 amperimètric amperimètrica=categories: A;fonts: LT;
 ample ampla [sup. amplíssim]=categories: A; font:apertium;
+superample superampla=categories: A; font:derivat;
 amplexicaule=categories: A;fonts: LT;
 amplexiforme=categories: A;fonts: LT;
 ampli àmplia=categories: A;fonts: LT;
