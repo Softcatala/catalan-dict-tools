@@ -749086,6 +749086,8 @@ fisicoquímiques fisicoquímic AQ0FP0
 fisicoquímiques fisicoquímica NCFP000
 fisicoteologia fisicoteologia NCFS000
 fisicoteologies fisicoteologia NCFP000
+fisicoterrenal fisicoterrenal AQ0CS0
+fisicoterrenals fisicoterrenal AQ0CP0
 fisicoteràpia fisicoteràpia NCFS000
 fisicoteràpies fisicoteràpia NCFP000
 fisioadsorcions fisioadsorció NCFP000
@@ -885000,6 +885002,10 @@ magiar magiar AQ0CS0
 magiar magiar NCCS000
 magiars magiar AQ0CP0
 magiars magiar NCCP000
+magicoreligiosa magicoreligiós AQ0FS0
+magicoreligioses magicoreligiós AQ0FP0
+magicoreligiosos magicoreligiós AQ0MP0
+magicoreligiós magicoreligiós AQ0MS0
 magins magí NCMP000
 magisme magisme NCMS000
 magismes magisme NCMP000
