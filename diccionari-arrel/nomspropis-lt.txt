@@ -57,6 +57,8 @@
 #Busca Busca NPCSG00
 #Bàrbera Bàrbera NPFSSP0 # avl: noms de persona
 #Cabacés Cabacés NPCSG00
+#Cache Cache NPCN000 # wikidata
+#Caché Caché NPCN000 # wikidata
 #Caetana Caetana NPFSSP0 # avl: noms de persona
 #Caetà Caetà NPMSSP0 # avl: noms de persona
 #Caietana Caietana NPFSSP0 # avl: noms de persona
@@ -16858,7 +16860,6 @@ Cacciaguida Cacciaguida NPCN000 # wikidata
 Cachan Cachan NPCSG00
 Cachar Cachar NPCN000 # wikidata
 Cachaço Cachaço NPCN000 # wikidata
-Cache Cache NPCN000 # wikidata
 Cacheu Cacheu NPCSG00
 Cachimba Cachimba NPCN000 # wikidata
 Cacho Cacho NPCN000 # wikidata
@@ -16870,7 +16871,6 @@ Cachrys Cachrys NPCN000 # wikidata
 Cachupa Cachupa NPCN000 # wikidata
 Cachy Cachy NPCN000 # wikidata
 CachyOS CachyOS NPCN000 # wikidata
-Caché Caché NPCN000 # wikidata
 Cacicus Cacicus NPCN000 # wikidata
 Cacine Cacine NPCN000 # wikidata
 Cacolo Cacolo NPCN000 # wikidata
@@ -31900,6 +31900,7 @@ FPR FPR NPCN000 # wikidata
 FPS FPS NPCN000 # wikidata
 FPT FPT NPCN000 # wikidata
 FR-4 FR-4 NPCN000 # wikidata
+FRAP FRAP NPMSO00
 FRC FRC NPCN000 # wikidata
 FRD FRD NPCN000 # wikidata
 FRF FRF NPCN000 # wikidata

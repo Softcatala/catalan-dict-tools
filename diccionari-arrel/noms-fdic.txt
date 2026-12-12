@@ -79448,6 +79448,7 @@ submon=categories: M;fonts: LT;
 submostra=categories: F;fonts: termcat;
 submostratge=categories: M;fonts: LT;
 submostreig=categories: M;fonts: LT;
+submoviment=categories: M;fonts: derivat;
 submucosa=categories: F;fonts: LT;
 submunició=categories: F;fonts: LT;
 submàscara=categories: F;fonts: softcatala;

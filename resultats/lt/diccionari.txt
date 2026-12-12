@@ -16779,7 +16779,6 @@ Cacciaguida Cacciaguida NPCN000
 Cachan Cachan NPCSG00
 Cachar Cachar NPCN000
 Cachaço Cachaço NPCN000
-Cache Cache NPCN000
 Cacheu Cacheu NPCSG00
 Cachimba Cachimba NPCN000
 Cacho Cacho NPCN000
@@ -16791,7 +16790,6 @@ Cachrys Cachrys NPCN000
 Cachupa Cachupa NPCN000
 Cachy Cachy NPCN000
 CachyOS CachyOS NPCN000
-Caché Caché NPCN000
 Cacicus Cacicus NPCN000
 Cacine Cacine NPCN000
 Cacolo Cacolo NPCN000
@@ -31911,6 +31909,7 @@ FPR FPR NPCN000
 FPS FPS NPCN000
 FPT FPT NPCN000
 FR-4 FR-4 NPCN000
+FRAP FRAP NPMSO00
 FRC FRC NPCN000
 FRD FRD NPCN000
 FRF FRF NPCN000
@@ -175949,6 +175948,10 @@ antifagocític antifagocític AQ0MS0
 antifagocítica antifagocític AQ0FS0
 antifagocítics antifagocític AQ0MP0
 antifagocítiques antifagocític AQ0FP0
+antifaller antifaller AQ0MS0
+antifallera antifaller AQ0FS0
+antifalleres antifaller AQ0FP0
+antifallers antifaller AQ0MP0
 antifaç antifaç NCMS000
 antifaços antifaç NCMP000
 antifebril antifebril AQ0CS0
@@ -1190964,6 +1190967,8 @@ submostrejat submostrejat AQ0MS0
 submostrejats submostrejat AQ0MP0
 submostrejos submostreig NCMP000
 submostres submostra NCFP000
+submoviment submoviment NCMS000
+submoviments submoviment NCMP000
 submucosa submucosa NCFS000
 submucosa submucós AQ0FS0
 submucoses submucosa NCFP000
@@ -1197370,6 +1197375,10 @@ supermalvada supermalvat AQ0FS0
 supermalvades supermalvat AQ0FP0
 supermalvat supermalvat AQ0MS0
 supermalvats supermalvat AQ0MP0
+supermanipulada supermanipulat AQ0FS0
+supermanipulades supermanipulat AQ0FP0
+supermanipulat supermanipulat AQ0MS0
+supermanipulats supermanipulat AQ0MP0
 supermaques supermaco AQ0FP0
 supermaquíssim supermaquíssim AQ0MS0
 supermaquíssima supermaquíssim AQ0FS0
