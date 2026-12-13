@@ -1037292,6 +1037292,10 @@ procromosoma procromosoma NCMS000
 procromosomes procromosoma NCMP000
 procronisme procronisme NCMS000
 procronismes procronisme NCMP000
+procrustiana procrustià AQ0FS0
+procrustianes procrustià AQ0FP0
+procrustians procrustià AQ0MP0
+procrustià procrustià AQ0MS0
 proctatrèsia proctatrèsia NCFS000
 proctatrèsies proctatrèsia NCFP000
 proctectomia proctectomia NCFS000

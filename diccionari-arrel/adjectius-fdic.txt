@@ -26776,6 +26776,7 @@ proconsular=categories: A;fonts: LT;
 procordal=categories: A;fonts: dsalut;
 procrastinador procrastinadora=categories: A;fonts: termcat;
 procreador procreadora=categories: A;fonts: LT;
+procrustià procrustiana=categories: A;fonts: termcat;
 proctogènic proctogènica=categories: A;fonts: dsalut;
 proctològic proctològica=categories: A;fonts: LT;
 proculeià proculeiana=categories: A;fonts: LT;
