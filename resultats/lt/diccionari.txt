@@ -66352,6 +66352,7 @@ PAI PAI NCMN000
 PAJ PAJ NPCN000
 PALAIOS PALAIOS NPCN000
 PAQ PAQ NPCN000
+PASOK PASOK NPMSO00
 PATH PATH NPCN000
 PAU PAU NCCN000
 PAX PAX NPCN000
@@ -175058,6 +175059,7 @@ antiatòmic antiatòmic AQ0MS0
 antiatòmica antiatòmic AQ0FS0
 antiatòmics antiatòmic AQ0MP0
 antiatòmiques antiatòmic AQ0FP0
+antiausteritat antiausteritat AQ0CN0
 antiaustríac antiaustríac AQ0MS0
 antiaustríaca antiaustríac AQ0FS0
 antiaustríacs antiaustríac AQ0MP0
@@ -913593,6 +913595,8 @@ metaqualona metaqualona NCFS000
 metaqualones metaqualona NCFP000
 metaraminol metaraminol NCMS000
 metaraminols metaraminol NCMP000
+metaraonament metaraonament NCMS000
+metaraonaments metaraonament NCMP000
 metarbital metarbital NCMS000
 metarbitals metarbital NCMP000
 metareflexions metareflexió NCFP000
@@ -934409,6 +934413,10 @@ multireincident multireincident AQ0CS0
 multireincidents multireincident AQ0CP0
 multireincidència multireincidència NCFS000
 multireincidències multireincidència NCFP000
+multireligiosa multireligiós AQ0FS0
+multireligioses multireligiós AQ0FP0
+multireligiosos multireligiós AQ0MP0
+multireligiós multireligiós AQ0MS0
 multiresistent multiresistent AQ0CS0
 multiresistents multiresistent AQ0CP0
 multirisc multirisc AQ0CN0
@@ -1090077,8 +1090085,8 @@ referenda referendar VMM02S00
 referendada referendar VMP00SF0
 referendades referendar VMP00PF0
 referendam referendar VMIP1P0B
-referendament referendament NCFS000
-referendaments referendament NCFP000
+referendament referendament NCMS000
+referendaments referendament NCMP000
 referendant referendar VMG00000
 referendar referendar VMN00000
 referendara referendar VMSI1S03
@@ -1159424,6 +1159432,8 @@ semipronacions semipronació NCFP000
 semipronació semipronació NCFS000
 semiprones semipron AQ0FP0
 semiprons semipron AQ0MP0
+semiproporcional semiproporcional AQ0CS0
+semiproporcionals semiproporcional AQ0CP0
 semiprotegida semiprotegit AQ0FS0
 semiprotegides semiprotegit AQ0FP0
 semiprotegit semiprotegit AQ0MS0
