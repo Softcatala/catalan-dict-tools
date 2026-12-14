@@ -36182,6 +36182,7 @@ Geleen Geleen NPCN000 # wikidata
 Geleenbeek Geleenbeek NPCN000 # wikidata
 Gelenipsa Gelenipsa NPCN000 # wikidata
 Gelet Gelet NPCNSP0
+Gelfond-Schneider Gelfond-Schneider NPCNSP0
 Gelgaudiškis Gelgaudiškis NPCN000 # wikidata
 Geli Geli NPCNSP0
 Gelida Gelida NPCNSP0
@@ -49652,6 +49653,7 @@ Lebiez Lebiez NPCN000 # wikidata
 Leblon Leblon NPCN000 # wikidata
 Lebo Lebo NPCN000 # wikidata
 Lebowa Lebowa NPCN000 # wikidata
+Lebowski Lebowski NPCNSP0
 Lebrija Lebrija NPCSG00
 Lebu Lebu NPCN000 # wikidata
 Lebucquière Lebucquière NPCN000 # wikidata

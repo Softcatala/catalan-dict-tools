@@ -36198,6 +36198,7 @@ Geleen Geleen NPCN000
 Geleenbeek Geleenbeek NPCN000
 Gelenipsa Gelenipsa NPCN000
 Gelet Gelet NPCNSP0
+Gelfond-Schneider Gelfond-Schneider NPCNSP0
 Gelgaudiškis Gelgaudiškis NPCN000
 Geli Geli NPCNSP0
 Gelida Gelida NPCNSP0
@@ -49804,6 +49805,7 @@ Lebiez Lebiez NPCN000
 Leblon Leblon NPCN000
 Lebo Lebo NPCN000
 Lebowa Lebowa NPCN000
+Lebowski Lebowski NPCNSP0
 Lebrija Lebrija NPCSG00
 Lebu Lebu NPCN000
 Lebucquière Lebucquière NPCN000
@@ -869598,6 +869600,10 @@ liricodramàtic liricodramàtic AQ0MS0
 liricodramàtica liricodramàtic AQ0FS0
 liricodramàtics liricodramàtic AQ0MP0
 liricodramàtiques liricodramàtic AQ0FP0
+liricoreligiosa liricoreligiós AQ0FS0
+liricoreligioses liricoreligiós AQ0FP0
+liricoreligiosos liricoreligiós AQ0MP0
+liricoreligiós liricoreligiós AQ0MS0
 lirisme lirisme NCMS000
 lirismes lirisme NCMP000
 lirona lirona NCFS000
@@ -922378,6 +922384,10 @@ misticisme misticisme NCMS000
 misticismes misticisme NCMP000
 misticitat misticitat NCFS000
 misticitats misticitat NCFP000
+misticoreligiosa misticoreligiós AQ0FS0
+misticoreligioses misticoreligiós AQ0FP0
+misticoreligiosos misticoreligiós AQ0MP0
+misticoreligiós misticoreligiós AQ0MS0
 mistific mistificar VMIP1S0B
 mistifica mistificar VMIP3S00
 mistifica mistificar VMM02S00
@@ -989646,6 +989656,8 @@ pensívols pensívol AQ0MP0
 penta penta NCFS000
 pentabit pentabit NCMS000
 pentabits pentabit NCMP000
+pentacle pentacle NCMS000
+pentacles pentacle NCMP000
 pentacloroetà pentacloroetà NCMS000
 pentaclorofenol pentaclorofenol NCMS000
 pentaclorofenols pentaclorofenol NCMP000
@@ -989704,8 +989716,8 @@ pentagonals pentagonal AQ0CP0
 pentagrama pentagrama NCMS000
 pentagrames pentagrama NCMP000
 pental pental NCMS000
-pentalfa pentalfa NCFS000
-pentalfes pentalfa NCFP000
+pentalfa pentalfa NCCS000
+pentalfes pentalfa NCCP000
 pentalogia pentalogia NCFS000
 pentalogies pentalogia NCFP000
 pentals pental NCMP000
