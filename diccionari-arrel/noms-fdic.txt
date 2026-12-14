@@ -11103,6 +11103,7 @@ bibiònid=categories: M;fonts: LT;
 bibliobús=categories: M;fonts: LT;
 biblioclasta=categories: MF;fonts: LT;
 bibliocleptòman bibliocleptòmana=categories: MF;fonts LT;
+bibliodiversitat=categories: FS;fonts: derivat;
 bibliofilisme=categories: M;fonts: LT;
 bibliofília=categories: F;fonts: LT;
 bibliofòbia=categories: F;fonts: LT;

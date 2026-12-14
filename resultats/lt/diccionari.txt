@@ -94439,6 +94439,7 @@ Vidai Vidai NPCN000
 Vidal Vidal NPCNSP0
 Vidal Vidal NPMSG00
 Vidal Vidal NPMSSP0
+Vidal-Quadras Vidal-Quadras NPCNSP0
 Vidala Vidala NPCNSP0
 Vidalet Vidalet NPCNSP0
 Vidalia Vidalia NPCN000
@@ -250369,6 +250370,7 @@ bibliocleptòmanes bibliocleptòman AQ0FP0
 bibliocleptòmanes bibliocleptòman NCFP000
 bibliocleptòmans bibliocleptòman AQ0MP0
 bibliocleptòmans bibliocleptòman NCMP000
+bibliodiversitat bibliodiversitat NCFS000
 bibliofilisme bibliofilisme NCMS000
 bibliofilismes bibliofilisme NCMP000
 bibliofília bibliofília NCFS000

@@ -94036,6 +94036,7 @@ Vidai Vidai NPCN000 # wikidata
 Vidal Vidal NPCNSP0
 Vidal Vidal NPMSG00
 Vidal Vidal NPMSSP0
+Vidal-Quadras Vidal-Quadras NPCNSP0
 Vidala Vidala NPCNSP0
 Vidalet Vidalet NPCNSP0
 Vidalia Vidalia NPCN000 # wikidata
