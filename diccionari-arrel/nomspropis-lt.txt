@@ -96108,6 +96108,7 @@ Wacken Wacken NPCN000 # wikidata
 Waco Waco NPCSG00
 Wacquemoulin Wacquemoulin NPCN000 # wikidata
 Wacquinghen Wacquinghen NPCN000 # wikidata
+Wad-Ras Wad-Ras NPCNG00
 Wada Wada NPCNSP0
 Wada Wada NPCNSP0 # medical
 Waddesdon Waddesdon NPCN000 # wikidata
