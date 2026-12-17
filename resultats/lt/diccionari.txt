@@ -44692,6 +44692,7 @@ Jarrier Jarrier NPCN000
 Jarry Jarry NPCN000
 Jars Jars NPCN000
 Jarsy Jarsy NPCN000
+Jaruzelski Jaruzelski NPCNSP0
 Jarville-la-Malgrange Jarville-la-Malgrange NPCN000
 Jarvis Jarvis NPCN000
 Jarzé Jarzé NPCN000
@@ -1159133,6 +1159134,8 @@ semillegendària semillegendari AQ0FS0
 semillegendàries semillegendari AQ0FP0
 semillibertat semillibertat NCFS000
 semillins semillí NCMP000
+semilliure semilliure AQ0CS0
+semilliures semilliure AQ0CP0
 semillí semillí NCMS000
 semilunar semilunar AQ0CS0
 semilunar semilunar NCMS000

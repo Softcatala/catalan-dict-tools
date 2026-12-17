@@ -44615,6 +44615,7 @@ Jarrier Jarrier NPCN000 # wikidata
 Jarry Jarry NPCN000 # wikidata
 Jars Jars NPCN000 # wikidata
 Jarsy Jarsy NPCN000 # wikidata
+Jaruzelski Jaruzelski NPCNSP0
 Jarville-la-Malgrange Jarville-la-Malgrange NPCN000 # wikidata
 Jarvis Jarvis NPCN000 # wikidata
 Jarzé Jarzé NPCN000 # wikidata
