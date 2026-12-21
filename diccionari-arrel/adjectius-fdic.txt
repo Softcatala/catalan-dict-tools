@@ -13918,6 +13918,7 @@ fotoperceptiu fotoperceptiva=categories: A;fonts: dsalut;
 fotoperiodístic fotoperiodística=categories: A;fonts: derivat;
 fotoprotector fotoprotectora=categories: A;fonts: derivat;
 fotoquímic fotoquímica=categories: A;fonts: LT;
+fotorealista=categories: A;fonts: derivat;
 fotoreceptiu fotoreceptiva=categories: A;fonts: dsalut;
 fotoreceptor fotoreceptora=categories: A;fonts: LT;
 fotoresistiu fotoresistiva=categories: A;fonts: LT;

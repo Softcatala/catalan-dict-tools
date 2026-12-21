@@ -3427,6 +3427,7 @@ desintubar=categories: V;model:cantar;fonts: DNV;
 desinvertir=categories: V;model:servir;fonts: derivat;
 desinvitar=categories: V;model:cantar;fonts: LT;
 desionitzar=categories: V;model:cantar;fonts: LT;
+desislamitzar=categories: V;model:cantar;fonts: derivat;
 desistir=categories: V;model:servir;fonts: LT;
 desitjar=categories: V;model:menjar;fonts: LT;
 desjudicialitzar=categories: V;model:cantar;fonts: derivat;

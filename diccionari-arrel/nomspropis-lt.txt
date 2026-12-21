@@ -31899,6 +31899,7 @@ FPP FPP NPCN000 # wikidata
 FPR FPR NPCN000 # wikidata
 FPS FPS NPCN000 # wikidata
 FPT FPT NPCN000 # wikidata
+FPÖ FPÖ NPMSO00
 FR-4 FR-4 NPCN000 # wikidata
 FRAP FRAP NPMSO00
 FRC FRC NPCN000 # wikidata
@@ -64678,6 +64679,7 @@ Olkaria Olkaria NPCN000 # wikidata
 Olla Olla NPFSG00
 Ollaberry Ollaberry NPCN000 # wikidata
 Ollainville Ollainville NPCN000 # wikidata
+Ollama Ollama NPCNO00
 Ollans Ollans NPCN000 # wikidata
 Ollantaytambo Ollantaytambo NPCN000 # wikidata
 Ollastra Ollastra NPCN000 # wikidata

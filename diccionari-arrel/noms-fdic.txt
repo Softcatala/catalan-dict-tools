@@ -24855,6 +24855,7 @@ desinència=categories: F;fonts: LT;
 desionització=categories: F;fonts: LT;
 desipramina=categories: F;fonts: dsalut;
 desirudina=categories: F;fonts: dsalut;
+desislamització=categories: F;fonts: LT;
 desistiment=categories: M;fonts: LT;
 desitjabilitat=categories: F;fonts: DDLC;
 desjudicialització=categories: F;fonts: derivat;
