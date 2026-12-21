@@ -75431,7 +75431,6 @@ Robledo Robledo NPCN000 # wikidata
 Robledollano Robledollano NPCN000 # wikidata
 Robles Robles NPCNSP0
 Robo-G Robo-G NPCN000 # wikidata
-Robotics;Notes Robotics;Notes NPCN000 # wikidata
 Robregordo Robregordo NPCN000 # wikidata
 Robres Robres NPCN000 # wikidata
 Robson Robson NPCSG00
@@ -85376,7 +85375,6 @@ Steinhof Steinhof NPCN000 # wikidata
 Steinigtwolmsdorf Steinigtwolmsdorf NPCN000 # wikidata
 Steinmeier Steinmeier NPCNSP0
 Steinreich Steinreich NPCN000 # wikidata
-Steins;Gate Steins;Gate NPCN000 # wikidata
 Steinsdalsfossen Steinsdalsfossen NPCN000 # wikidata
 Steinsel Steinsel NPCN000 # wikidata
 Steinseltz Steinseltz NPCN000 # wikidata

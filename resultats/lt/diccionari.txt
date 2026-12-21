@@ -75703,7 +75703,6 @@ Robledo Robledo NPCN000
 Robledollano Robledollano NPCN000
 Robles Robles NPCNSP0
 Robo-G Robo-G NPCN000
-Robotics;Notes Robotics;Notes NPCN000
 Robregordo Robregordo NPCN000
 Robres Robres NPCN000
 Robson Robson NPCSG00
@@ -85698,7 +85697,6 @@ Steinhof Steinhof NPCN000
 Steinigtwolmsdorf Steinigtwolmsdorf NPCN000
 Steinmeier Steinmeier NPCNSP0
 Steinreich Steinreich NPCN000
-Steins;Gate Steins;Gate NPCN000
 Steinsdalsfossen Steinsdalsfossen NPCN000
 Steinsel Steinsel NPCN000
 Steinseltz Steinseltz NPCN000
@@ -498714,7 +498712,13 @@ desubica desubicar VMM02S00
 desubicacions desubicació NCFP000
 desubicació desubicació NCFS000
 desubicada desubicar VMP00SF0
+desubicada desubicat AQ0FS0
 desubicades desubicar VMP00PF0
+desubicades desubicat AQ0FP0
+desubicadíssim desubicadíssim AQAMS0
+desubicadíssima desubicadíssim AQAFS0
+desubicadíssimes desubicadíssim AQAFP0
+desubicadíssims desubicadíssim AQAMP0
 desubicam desubicar VMIP1P0B
 desubicant desubicar VMG00000
 desubicar desubicar VMN00000
@@ -498741,7 +498745,9 @@ desubicasses desubicar VMSI2S06
 desubicassin desubicar VMSI3P04
 desubicassis desubicar VMSI2S04
 desubicat desubicar VMP00SM0
+desubicat desubicat AQ0MS0
 desubicats desubicar VMP00PM0
+desubicats desubicat AQ0MP0
 desubicau desubicar VMIP2P0B
 desubicau desubicar VMM02P0B
 desubicava desubicar VMII1S00

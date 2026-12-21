@@ -8,7 +8,7 @@
 51d49
 < CCAA CA NCFP000
 ** Compara adjectius **
-14430c14430
+14483c14483
 < azzurre azzurro AQ0FP0
 ---
 > azzurres azzurro AQ0FP0

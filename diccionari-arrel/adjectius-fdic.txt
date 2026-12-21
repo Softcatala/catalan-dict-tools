@@ -9448,6 +9448,7 @@ destrossador destrossadora=categories: A;fonts: LT;
 destructible=categories: A;fonts: LT;
 destructiu destructiva=categories: A;fonts: LT;
 destructor destructora=categories: A;fonts: LT;
+desubicat desubicada [sup. desubicadíssim]=categories: A;fonts: participi;
 desuet desueta=categories: A;fonts: LT;
 desvalencianitzador -a=categories: A;fonts: derivat;
 desvalgut desvalguda [sup. desvalgudíssim]=categories: A; font:apertium;
