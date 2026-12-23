@@ -68476,6 +68476,7 @@ postadolescent=categories: MF;fonts: derivat;
 postadolescència=categories: F;fonts: derivat;
 postal=categories: F;fonts: LT;
 postaleta=categories: F;fonts: diminutiu;
+postalfabetisme=categories: MS;fonts: derivat;
 postalfabetització=categories: F;fonts: derivat;
 postam=categories: M;fonts: LT;
 postamniocentesi=categories: F;fonts: dsalut;

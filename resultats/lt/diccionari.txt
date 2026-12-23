@@ -1021494,6 +1021494,7 @@ postal postal AQ0CS0
 postal postal NCFS000
 postaleta postaleta NCFS000
 postaletes postaleta NCFP000
+postalfabetisme postalfabetisme NCMS000
 postalfabetitzacions postalfabetització NCFP000
 postalfabetització postalfabetització NCFS000
 postalfabètic postalfabètic AQ0MS0
