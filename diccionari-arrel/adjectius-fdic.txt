@@ -5698,6 +5698,7 @@ caixmiri=categories: A;fonts: LT;
 caixmirià caixmiriana=categories: A;fonts: LT;
 caixmirà caixmirana=categories: A;fonts: LT;
 caixubi caixúbia=categories: A;fonts: LT;
+cajun=categories: A;fonts: termcat,avl;
 calabrià calabriana=categories: A;fonts: LT;
 calabrès calabresa=categories: A;fonts: LT;
 calaceità calaceitana=categories: A;fonts: LT;

@@ -278539,6 +278539,8 @@ caixúbia caixubi NCFS000
 caixúbies caixubi AQ0FP0
 caixúbies caixubi NCFP000
 caixús caixú NCMP000
+cajun cajun AQ0CS0
+cajuns cajun AQ0CP0
 cal calar VMIP1S0B
 cal caldre VMIP3S00
 cala cala NCFS000
@@ -916005,6 +916007,8 @@ microdosificació microdosificació NCFS000
 microdosimetria microdosimetria NCFS000
 microdosimetries microdosimetria NCFP000
 microdosis microdosi NCFP000
+microdrama microdrama NCMS000
+microdrames microdrama NCMP000
 microdrepanocitosi microdrepanocitosi NCFS000
 microdrepanocitosis microdrepanocitosi NCFP000
 microduplicacions microduplicació NCFP000

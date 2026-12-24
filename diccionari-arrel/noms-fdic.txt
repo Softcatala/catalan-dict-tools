@@ -55290,6 +55290,7 @@ microdontisme=categories: M;fonts: dsalut;
 microdosi=categories: F;fonts: dsalut;
 microdosificació=categories: F;fonts: dsalut;
 microdosimetria=categories: F;fonts: derivat;
+microdrama=categories: M;fonts: derivat;
 microdrepanocitosi=categories: F;fonts: dsalut;
 microduplicació=categories: F;fonts: dsalut;
 microduresa=categories: F;fonts: derivat;
