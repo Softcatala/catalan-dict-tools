@@ -61712,7 +61712,7 @@ Naturita Naturita NPCN000 # wikidata
 Natxa Natxa NPFSSP0 # avl: noms de persona
 Natxo Natxo NPMSSP0
 Natzarena Natzarena NPFSSP0 # avl: noms de persona
-Natzaret Natzaret NPMSG00
+Natzaret Natzaret NPCSG00
 Natzari Natzari NPMSSP0 # avl: noms de persona
 Natzarè Natzarè NPMSSP0 # avl: noms de persona
 Natzaré Natzarè NPMSSP0 # avl: noms de persona

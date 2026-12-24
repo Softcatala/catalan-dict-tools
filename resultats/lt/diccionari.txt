@@ -61900,7 +61900,7 @@ Naturita Naturita NPCN000
 Natxa Natxa NPFSSP0
 Natxo Natxo NPMSSP0
 Natzarena Natzarena NPFSSP0
-Natzaret Natzaret NPMSG00
+Natzaret Natzaret NPCSG00
 Natzari Natzari NPMSSP0
 Natzarè Natzarè NPMSSP0
 Natzaré Natzarè NPMSSP0
@@ -731496,6 +731496,10 @@ extrabucal extrabucal AQ0CS0
 extrabucals extrabucal AQ0CP0
 extrabulbar extrabulbar AQ0CS0
 extrabulbars extrabulbar AQ0CP0
+extrabíblic extrabíblic AQ0MS0
+extrabíblica extrabíblic AQ0FS0
+extrabíblics extrabíblic AQ0MP0
+extrabíbliques extrabíblic AQ0FP0
 extrac extreure VMIP1S00
 extracanviari extracanviari AQ0MS0
 extracanviaris extracanviari AQ0MP0
@@ -937328,6 +937332,10 @@ musulmana musulmà AQ0FS0
 musulmana musulmà NCFS000
 musulmanes musulmà AQ0FP0
 musulmanes musulmà NCFP000
+musulmanocristiana musulmanocristià AQ0FS0
+musulmanocristianes musulmanocristià AQ0FP0
+musulmanocristians musulmanocristià AQ0MP0
+musulmanocristià musulmanocristià AQ0MS0
 musulmans musulmà AQ0MP0
 musulmans musulmà NCMP000
 musulmà musulmà AQ0MS0
@@ -1025726,6 +1025734,10 @@ preceptuïn preceptuar VMSP3P0Y
 preceptuïs preceptuar VMSP2S0Y
 precerebral precerebral AQ0CS0
 precerebrals precerebral AQ0CP0
+preceràmic preceràmic AQ0MS0
+preceràmica preceràmic AQ0FS0
+preceràmics preceràmic AQ0MP0
+preceràmiques preceràmic AQ0FP0
 precessions precessió NCFP000
 precessió precessió NCFS000
 precientífic precientífic AQ0MS0
