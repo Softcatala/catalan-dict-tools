@@ -525948,6 +525948,8 @@ ecoguiats ecoguiat AQ0MP0
 ecoic ecoic AQ0MS0
 ecoica ecoic AQ0FS0
 ecoics ecoic AQ0MP0
+ecoindústria ecoindústria NCFS000
+ecoindústries ecoindústria NCFP000
 ecoiques ecoic AQ0FP0
 ecolingüisme ecolingüisme NCMS000
 ecolingüismes ecolingüisme NCMP000
@@ -1031669,6 +1031671,8 @@ prepubertat prepubertat NCFS000
 prepubertats prepubertat NCFP000
 prepubescència prepubescència NCFS000
 prepubescències prepubescència NCFP000
+prepublicacions prepublicació NCFP000
+prepublicació prepublicació NCFS000
 prepuci prepuci NCMS000
 prepucial prepucial AQ0CS0
 prepucials prepucial AQ0CP0
